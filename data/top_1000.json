@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05 01:57",
+  "fecha": "2026-12-05 03:04",
   "total": 1000,
   "tickers": [
     "ECL",
@@ -491,6 +491,7 @@
     "OGN",
     "OMC",
     "PECO",
+    "RCBC",
     "RYZ",
     "SCL",
     "SKWD",
@@ -1000,7 +1001,6 @@
     "FLGT",
     "PROF",
     "RGR",
-    "VSNT",
-    "CR"
+    "VSNT"
   ]
 }
