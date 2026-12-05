@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-04 23:36",
+  "fecha": "2026-12-05 01:57",
   "total": 1000,
   "tickers": [
     "ECL",
@@ -108,7 +108,6 @@
     "KMB",
     "BN",
     "FA",
-    "FSK",
     "FTS",
     "OGS",
     "ORLY",
@@ -129,6 +128,7 @@
     "AMG",
     "AMPH",
     "APLE",
+    "KDP",
     "MMYT",
     "OPCH",
     "ICE",
@@ -316,6 +316,7 @@
     "SXC",
     "ALSN",
     "CF",
+    "FSK",
     "LEGH",
     "SGMT",
     "XPO",
@@ -396,7 +397,6 @@
     "CL",
     "DD",
     "HNGE",
-    "KDP",
     "REGN",
     "RPC",
     "WMT",
@@ -491,7 +491,6 @@
     "OGN",
     "OMC",
     "PECO",
-    "RCBC",
     "RYZ",
     "SCL",
     "SKWD",
@@ -517,7 +516,6 @@
     "TECH",
     "BMI",
     "FRPT",
-    "HWBK",
     "INDP",
     "SJB",
     "TSN",
@@ -809,7 +807,6 @@
     "TNET",
     "CPNG",
     "IFF",
-    "KEQU",
     "PRAX",
     "VAC",
     "ASTL",
@@ -1001,6 +998,9 @@
     "OKTA",
     "PFE",
     "FLGT",
-    "PROF"
+    "PROF",
+    "RGR",
+    "VSNT",
+    "CR"
   ]
 }
