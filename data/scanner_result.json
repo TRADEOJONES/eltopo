@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-08 06:27",
-  "total_analizados": 3176,
-  "tiempo_segundos": 3472.6,
+  "fecha": "2026-12-08 07:58",
+  "total_analizados": 3175,
+  "tiempo_segundos": 2392.0,
   "top_long": [
     {
       "ticker": "MA",
@@ -814,7 +814,7 @@
         "margen_bruto": 0.75276,
         "margen_operativo": 0.37544,
         "margen_neto": 0.2996,
-        "per": 22.360294,
+        "per": 22.036232,
         "per_forward": 27.984575,
         "ps": 6.5608907,
         "pb": 3.0904472,
@@ -1757,7 +1757,7 @@
     },
     {
       "ticker": "DEI",
-      "score_long": 4.155,
+      "score_long": 3.975,
       "score_short": 8.58,
       "precio": 9.06,
       "desglose_long": {
@@ -1771,7 +1771,7 @@
         "poc": 10.0,
         "obv": 2.0,
         "fundamental": 1.5,
-        "sentimiento": 5.0,
+        "sentimiento": 3.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -1885,22 +1885,54 @@
         "recomendacion": "hold"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 0,
+          "buy": 1,
+          "hold": 12,
+          "sell": 5,
+          "strong_sell": 1,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": null,
         "insider_ventas": null,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-02-08",
+        "dias_hasta_earnings": 61,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": -0.05,
+            "estimado": -0.0404,
+            "sorpresa_pct": -23.7624
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": -0.02,
+            "estimado": -0.0202,
+            "sorpresa_pct": 0.9901
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": -0.02,
+            "estimado": -0.0505,
+            "sorpresa_pct": 60.396
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": -0.04,
+            "estimado": -0.0525,
+            "sorpresa_pct": 23.8095
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "MC",
-      "score_long": 4.965,
+      "score_long": 5.055,
       "score_short": 8.54,
       "precio": 51.25,
       "desglose_long": {
@@ -1914,7 +1946,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 9.0,
-        "sentimiento": 6.0,
+        "sentimiento": 7.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2028,22 +2060,54 @@
         "recomendacion": "hold"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 3,
+          "buy": 7,
+          "hold": 7,
+          "sell": 1,
+          "strong_sell": 1,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": 33,
         "insider_ventas": 1,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-02-02",
+        "dias_hasta_earnings": 55,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": 0.75,
+            "estimado": 0.7444,
+            "sorpresa_pct": 0.7523
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.63,
+            "estimado": 0.6376,
+            "sorpresa_pct": -1.192
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.5,
+            "estimado": 0.5651,
+            "sorpresa_pct": -11.5201
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 1.13,
+            "estimado": 0.8426,
+            "sorpresa_pct": 34.1087
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "HDSN",
-      "score_long": 4.34,
+      "score_long": 4.52,
       "score_short": 8.535,
       "precio": 4.04,
       "desglose_long": {
@@ -2057,7 +2121,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 1.0,
-        "sentimiento": 6.0,
+        "sentimiento": 8.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2171,22 +2235,54 @@
         "recomendacion": "none"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 2,
+          "buy": 5,
+          "hold": 3,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": 7,
         "insider_ventas": 0,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-03-02",
+        "dias_hasta_earnings": 83,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": 0.05,
+            "estimado": 0.1224,
+            "sorpresa_pct": -59.1503
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.12,
+            "estimado": 0.1811,
+            "sorpresa_pct": -33.7383
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.01,
+            "estimado": 0.0627,
+            "sorpresa_pct": -84.051
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": -0.2,
+            "estimado": -0.0842,
+            "sorpresa_pct": -137.5297
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "IMPP",
-      "score_long": 4.97,
+      "score_long": 5.24,
       "score_short": 8.535,
       "precio": 3.98,
       "desglose_long": {
@@ -2200,7 +2296,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 10.0,
-        "sentimiento": 5.0,
+        "sentimiento": 8.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2314,22 +2410,54 @@
         "recomendacion": "none"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 2,
+          "buy": 4,
+          "hold": 1,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": 1,
         "insider_ventas": 1,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2026-12-14",
+        "dias_hasta_earnings": 5,
+        "historial_earnings": [
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.7,
+            "estimado": 0.7446,
+            "sorpresa_pct": -5.9898
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.57,
+            "estimado": 0.3468,
+            "sorpresa_pct": 64.3599
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 0.35,
+            "estimado": 0.3468,
+            "sorpresa_pct": 0.9227
+          },
+          {
+            "periodo": "2025-09-30",
+            "actual": 0.29,
+            "estimado": 0.1122,
+            "sorpresa_pct": 158.467
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "SD",
-      "score_long": 4.58,
+      "score_long": 4.85,
       "score_short": 8.525,
       "precio": 12.12,
       "desglose_long": {
@@ -2343,7 +2471,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 10.0,
-        "sentimiento": 5.0,
+        "sentimiento": 8.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2457,16 +2585,48 @@
         "recomendacion": "none"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 3,
+          "buy": 5,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": 1,
         "insider_ventas": 2,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-03-02",
+        "dias_hasta_earnings": 83,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": 0.64,
+            "estimado": 0.5253,
+            "sorpresa_pct": 21.8351
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.57,
+            "estimado": 0.7725,
+            "sorpresa_pct": -26.2136
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.59,
+            "estimado": 0.4223,
+            "sorpresa_pct": 39.7111
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 0.34,
+            "estimado": 0.3811,
+            "sorpresa_pct": -10.7846
+          }
+        ],
         "nota": "OK"
       }
     },
@@ -2615,7 +2775,7 @@
     },
     {
       "ticker": "MLR",
-      "score_long": 4.175,
+      "score_long": 4.355,
       "score_short": 8.51,
       "precio": 45.02,
       "desglose_long": {
@@ -2629,7 +2789,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 5.5,
-        "sentimiento": 5.0,
+        "sentimiento": 7.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2743,16 +2903,48 @@
         "recomendacion": "none"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 1,
+          "buy": 3,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": null,
         "insider_ventas": null,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-03-02",
+        "dias_hasta_earnings": 83,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": 0.54,
+            "estimado": 0.6515,
+            "sorpresa_pct": -17.1144
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.63,
+            "estimado": 0.3692,
+            "sorpresa_pct": 70.6392
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.05,
+            "estimado": 0.2666,
+            "sorpresa_pct": -81.2453
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 0.29,
+            "estimado": 0.0737,
+            "sorpresa_pct": 293.4871
+          }
+        ],
         "nota": "OK"
       }
     },
@@ -2895,13 +3087,38 @@
       "catalizadores": {
         "proximos_earnings": null,
         "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": -0.1,
+            "estimado": null,
+            "sorpresa_pct": null
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": -0.03,
+            "estimado": null,
+            "sorpresa_pct": null
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": -0.1,
+            "estimado": null,
+            "sorpresa_pct": null
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": -0.07,
+            "estimado": null,
+            "sorpresa_pct": null
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "RRR",
-      "score_long": 4.185,
+      "score_long": 4.455,
       "score_short": 8.48,
       "precio": 44.78,
       "desglose_long": {
@@ -2915,7 +3132,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 7.5,
-        "sentimiento": 5.0,
+        "sentimiento": 8.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -3029,22 +3246,54 @@
         "recomendacion": "strong_buy"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 5,
+          "buy": 16,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": null,
         "insider_ventas": null,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-02-08",
+        "dias_hasta_earnings": 61,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": -0.17,
+            "estimado": 0.483,
+            "sorpresa_pct": -135.1967
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.67,
+            "estimado": 0.5801,
+            "sorpresa_pct": 15.4973
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": 0.73,
+            "estimado": 0.7075,
+            "sorpresa_pct": 3.1802
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 0.75,
+            "estimado": 0.6171,
+            "sorpresa_pct": 21.5362
+          }
+        ],
         "nota": "OK"
       }
     },
     {
       "ticker": "KRNT",
-      "score_long": 3.795,
+      "score_long": 4.065,
       "score_short": 8.44,
       "precio": 14.53,
       "desglose_long": {
@@ -3058,7 +3307,7 @@
         "poc": 4.0,
         "obv": 2.0,
         "fundamental": 4.5,
-        "sentimiento": 4.0,
+        "sentimiento": 7.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -3172,16 +3421,48 @@
         "recomendacion": "buy"
       },
       "sentimiento": {
-        "recomendacion_analistas": null,
+        "recomendacion_analistas": {
+          "strong_buy": 3,
+          "buy": 6,
+          "hold": 2,
+          "sell": 0,
+          "strong_sell": 0,
+          "periodo": "2026-12-01"
+        },
         "precio_objetivo": null,
         "insider_compras": 0,
         "insider_ventas": 14,
         "nota": "OK"
       },
       "catalizadores": {
-        "proximos_earnings": null,
-        "dias_hasta_earnings": null,
-        "historial_earnings": null,
+        "proximos_earnings": "2027-02-09",
+        "dias_hasta_earnings": 62,
+        "historial_earnings": [
+          {
+            "periodo": "2026-09-30",
+            "actual": 0.11,
+            "estimado": 0.0471,
+            "sorpresa_pct": 133.5456
+          },
+          {
+            "periodo": "2026-06-30",
+            "actual": 0.04,
+            "estimado": -0.0077,
+            "sorpresa_pct": 619.4805
+          },
+          {
+            "periodo": "2026-03-31",
+            "actual": -0.01,
+            "estimado": -0.0188,
+            "sorpresa_pct": 46.8085
+          },
+          {
+            "periodo": "2025-12-31",
+            "actual": 0.18,
+            "estimado": 0.1268,
+            "sorpresa_pct": 41.9558
+          }
+        ],
         "nota": "OK"
       }
     }
