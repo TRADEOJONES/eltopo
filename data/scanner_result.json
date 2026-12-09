@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-09 01:24",
-  "total_analizados": 3170,
-  "tiempo_segundos": 2666.2,
+  "fecha": "2026-12-09 02:53",
+  "total_analizados": 3168,
+  "tiempo_segundos": 2084.0,
   "top_long": [
     {
       "ticker": "ULTA",
@@ -814,7 +814,7 @@
         "margen_bruto": 0.35117,
         "margen_operativo": 0.19463,
         "margen_neto": 0.09912,
-        "per": 34.177185,
+        "per": 34.343903,
         "per_forward": 30.346983,
         "ps": 3.4729161,
         "pb": 7.013149,

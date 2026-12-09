@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09 01:24",
+  "fecha": "2026-12-09 02:53",
   "total": 1000,
   "tickers": [
     "ULTA",
@@ -322,6 +322,7 @@
     "ARMK",
     "CXM",
     "INFU",
+    "IRHO",
     "MCW",
     "RPM",
     "SBLK",
@@ -389,6 +390,7 @@
     "CR",
     "ENSG",
     "LFST",
+    "PAY",
     "VIA",
     "AAPL",
     "CPRX",
@@ -474,7 +476,6 @@
     "ZTS",
     "NSC",
     "BAX",
-    "IRHO",
     "KRSA",
     "MAR",
     "QGEN",
@@ -987,8 +988,8 @@
     "MODG",
     "BWFG",
     "EVRG",
-    "NAT",
     "NAMS",
+    "NAT",
     "RSKD",
     "SAFT",
     "SGP",
@@ -1000,7 +1001,6 @@
     "JBTM",
     "SRAD",
     "IMAX",
-    "RKT",
-    "ESNT"
+    "RKT"
   ]
 }
