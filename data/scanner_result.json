@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-10 05:58",
-  "total_analizados": 3187,
-  "tiempo_segundos": 3480.0,
+  "fecha": "2026-12-10 07:24",
+  "total_analizados": 3180,
+  "tiempo_segundos": 2020.9,
   "top_long": [
     {
       "ticker": "APT",
@@ -114,7 +114,7 @@
         "margen_bruto": 0.38567,
         "margen_operativo": 0.08676,
         "margen_neto": 0.08083,
-        "per": 12.44,
+        "per": 12.693877,
         "per_forward": 5.362069,
         "ps": 1.0017362,
         "pb": 0.95898855,
@@ -464,7 +464,7 @@
         "margen_bruto": 0.65345,
         "margen_operativo": 0.2752,
         "margen_neto": 0.1844,
-        "per": 17.445574,
+        "per": 17.91356,
         "per_forward": 17.167381,
         "ps": 3.2448335,
         "pb": 18.435583,
@@ -1167,7 +1167,7 @@
         "margen_operativo": 0.18927,
         "margen_neto": 0.14245,
         "per": 8.047052,
-        "per_forward": 5.916172,
+        "per_forward": 5.876459,
         "ps": 1.0800018,
         "pb": 0.83311146,
         "ev_ebitda": 2.738,
@@ -1181,7 +1181,7 @@
         "market_cap": 6821808128.0,
         "enterprise_value": 7523467264.0,
         "beta": 0.398,
-        "precio_objetivo": 177.93333,
+        "precio_objetivo": 177.0625,
         "recomendacion": "buy"
       },
       "sentimiento": {
@@ -1691,7 +1691,7 @@
         "margen_bruto": 0.82096,
         "margen_operativo": 0.28291,
         "margen_neto": 0.16673,
-        "per": 8.278546,
+        "per": 8.394737,
         "per_forward": 4.9381876,
         "ps": 1.3722308,
         "pb": 0.9786676,
@@ -1882,7 +1882,7 @@
         "enterprise_value": 4242342400.0,
         "beta": 0.462,
         "precio_objetivo": 88.0,
-        "recomendacion": "none"
+        "recomendacion": "buy"
       },
       "sentimiento": {
         "recomendacion_analistas": null,
@@ -2009,8 +2009,8 @@
         "margen_bruto": 0.3039,
         "margen_operativo": 0.13851,
         "margen_neto": 0.09702,
-        "per": 7.482886,
-        "per_forward": 7.449752,
+        "per": 7.8381786,
+        "per_forward": 7.5388875,
         "ps": 0.72258013,
         "pb": 1.0999606,
         "ev_ebitda": 5.267,
@@ -3025,7 +3025,7 @@
         "market_cap": 54394273792.0,
         "enterprise_value": 72053276672.0,
         "beta": 0.201,
-        "precio_objetivo": 71.11111,
+        "precio_objetivo": 70.39286,
         "recomendacion": "buy"
       },
       "sentimiento": {
