@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-10 08:52",
-  "total_analizados": 3179,
-  "tiempo_segundos": 2343.8,
+  "fecha": "2026-12-10 10:13",
+  "total_analizados": 3178,
+  "tiempo_segundos": 1488.2,
   "top_long": [
     {
       "ticker": "APT",
@@ -2078,11 +2078,11 @@
       "macd_signal": -2.097853750805884,
       "mm50": 121.55879999999999,
       "mm200": 126.934875,
-      "vol_relativo": 1.516289791175811,
+      "vol_relativo": 1.517440810010045,
       "atr": 3.2303634507811614,
       "adx": 26.07779600261326,
       "poc": 122.4339,
-      "obv": 17407909.0,
+      "obv": 17407351.0,
       "obv_anterior": 19620128.0,
       "precios_historicos": [
         129.52,
@@ -2867,7 +2867,7 @@
         "margen_bruto": 0.20899001,
         "margen_operativo": 0.11653,
         "margen_neto": 0.088719994,
-        "per": 15.836996,
+        "per": 15.779198,
         "per_forward": 15.828908,
         "ps": 1.3814867,
         "pb": 1.904374,

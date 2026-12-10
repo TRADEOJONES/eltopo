@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-10 08:52",
+  "fecha": "2026-12-10 10:13",
   "total": 1000,
   "tickers": [
     "APT",
@@ -930,7 +930,6 @@
     "WY",
     "APC",
     "ATI",
-    "BOLT",
     "NI",
     "ANRO",
     "GFF",
@@ -1001,6 +1000,7 @@
     "KB",
     "OSW",
     "PRA",
-    "META"
+    "META",
+    "MZTI"
   ]
 }
