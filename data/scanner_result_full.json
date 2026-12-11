@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-11 07:12",
-  "total_analizados": 3195,
-  "tiempo_segundos": 2639.0,
+  "fecha": "2026-12-11 09:28",
+  "total_analizados": 3193,
+  "tiempo_segundos": 2191.4,
   "universo_usado": 5200,
   "tickers_solicitados": 5200,
-  "tickers_descartados": 2005,
+  "tickers_descartados": 2007,
   "porcentaje_valido": 61.4,
   "top_long": [
     {
