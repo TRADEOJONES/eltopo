@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-11 07:58",
+  "fecha": "2026-12-11 10:15",
   "total": 1000,
   "tickers": [
     "HAS",
@@ -348,7 +348,6 @@
     "CART",
     "CMG",
     "TTWO",
-    "YCS",
     "ERIE",
     "FBIN",
     "HOLX",
@@ -521,6 +520,7 @@
     "MLM",
     "PACS",
     "PAG",
+    "PNRG",
     "ALV",
     "NVRI",
     "WAT",
@@ -672,7 +672,6 @@
     "GRND",
     "OBIO",
     "PANW",
-    "PNRG",
     "PSN",
     "AMLX",
     "DMRA",
@@ -711,7 +710,6 @@
     "NCT",
     "CAVA",
     "PRA",
-    "CKX",
     "EWTX",
     "HOG",
     "MHK",
@@ -762,6 +760,7 @@
     "EIX",
     "LAW",
     "MGM",
+    "PMCB",
     "PRVA",
     "SBAC",
     "BRCB",
@@ -882,7 +881,6 @@
     "MPU",
     "PATK",
     "PERI",
-    "PMCB",
     "SKIN",
     "SLQT",
     "ARLO",
@@ -955,6 +953,7 @@
     "TRMD",
     "VFC",
     "VRTX",
+    "ADSE",
     "BORR",
     "RICK",
     "SWK",
@@ -1001,6 +1000,7 @@
     "APLS",
     "ATRO",
     "BEN",
-    "BWMN"
+    "BWMN",
+    "TCX"
   ]
 }

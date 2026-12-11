@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-11 07:58",
-  "total_analizados": 3161,
-  "tiempo_segundos": 2721.2,
+  "fecha": "2026-12-11 10:15",
+  "total_analizados": 3157,
+  "tiempo_segundos": 2736.5,
   "top_long": [
     {
       "ticker": "HAS",
@@ -1692,7 +1692,7 @@
         "margen_operativo": 0.41787997,
         "margen_neto": 0.22869,
         "per": 7.7618275,
-        "per_forward": 8.265052,
+        "per_forward": 8.28027,
         "ps": 1.7732179,
         "pb": 2.0290844,
         "ev_ebitda": 4.579,
