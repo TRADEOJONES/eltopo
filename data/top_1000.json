@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-15 12:21",
+  "fecha": "2026-12-15 13:44",
   "total": 1000,
   "tickers": [
     "BLFS",
@@ -302,6 +302,7 @@
     "TECH",
     "TPC",
     "VTRS",
+    "RHP",
     "WSR",
     "ASUR",
     "BILL",
@@ -668,7 +669,6 @@
     "MMM",
     "OGE",
     "WEN",
-    "RHP",
     "ARX",
     "TGNA",
     "EFOR",
@@ -743,8 +743,8 @@
     "DOCU",
     "KRMD",
     "ERAS",
-    "LBTYA",
     "LBTYK",
+    "LBTYA",
     "RVSB",
     "FLGT",
     "LXFR",

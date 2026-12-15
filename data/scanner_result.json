@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-15 12:21",
+  "fecha": "2026-12-15 13:44",
   "total_analizados": 3169,
-  "tiempo_segundos": 2685.7,
+  "tiempo_segundos": 2198.8,
   "top_long": [],
   "top_short": [
     {
@@ -2286,7 +2286,7 @@
         "market_cap": 7363730432.0,
         "enterprise_value": 11753730048.0,
         "beta": 0.666,
-        "precio_objetivo": 76.35294,
+        "precio_objetivo": 75.64706,
         "recomendacion": "buy"
       },
       "sentimiento": {
