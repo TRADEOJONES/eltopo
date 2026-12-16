@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-16 07:18",
-  "total_analizados": 3212,
-  "tiempo_segundos": 3297.9,
+  "fecha": "2026-12-16 09:42",
+  "total_analizados": 3243,
+  "tiempo_segundos": 4104.5,
   "universo_usado": 5200,
   "tickers_solicitados": 5200,
-  "tickers_descartados": 1988,
-  "porcentaje_valido": 61.8,
+  "tickers_descartados": 1957,
+  "porcentaje_valido": 62.4,
   "top_long": [
     {
       "ticker": "HAE",
