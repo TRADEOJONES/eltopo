@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-16 23:25",
-  "total_analizados": 3174,
-  "tiempo_segundos": 3934.0,
+  "fecha": "2026-12-17 02:01",
+  "total_analizados": 3182,
+  "tiempo_segundos": 3266.8,
   "top_long": [],
   "top_short": [
     {
@@ -149,7 +149,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-09",
-        "dias_hasta_earnings": 54,
+        "dias_hasta_earnings": 53,
         "historial_earnings": [
           {
             "periodo": "2026-06-30",
@@ -294,7 +294,7 @@
         "per_forward": 19.735294,
         "ps": 3.0305166,
         "pb": 6.2783623,
-        "ev_ebitda": 14.359,
+        "ev_ebitda": 14.319,
         "deuda_equity": 347.797,
         "current_ratio": 0.819,
         "quick_ratio": 0.819,
@@ -303,7 +303,7 @@
         "dividend_yield": 8.64,
         "payout_ratio": 2.5106,
         "market_cap": 935265920.0,
-        "enterprise_value": 2646294528.0,
+        "enterprise_value": 2638844416.0,
         "beta": 0.897,
         "precio_objetivo": 42.0,
         "recomendacion": "none"
@@ -324,7 +324,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-25",
-        "dias_hasta_earnings": 70,
+        "dias_hasta_earnings": 69,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -478,7 +478,7 @@
         "dividend_yield": 3.03,
         "payout_ratio": 0.2929,
         "market_cap": 325535328.0,
-        "enterprise_value": 273271264.0,
+        "enterprise_value": 285027328.0,
         "beta": 0.33,
         "precio_objetivo": null,
         "recomendacion": "none"
@@ -492,7 +492,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-01-25",
-        "dias_hasta_earnings": 39,
+        "dias_hasta_earnings": 38,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -646,9 +646,9 @@
         "dividend_yield": 3.49,
         "payout_ratio": 0.4026,
         "market_cap": 90895835136.0,
-        "enterprise_value": 58104590336.0,
+        "enterprise_value": 58966843392.0,
         "beta": 1.251,
-        "precio_objetivo": 115.942245,
+        "precio_objetivo": 116.02157,
         "recomendacion": "buy"
       },
       "sentimiento": {
@@ -667,7 +667,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-24",
-        "dias_hasta_earnings": 69,
+        "dias_hasta_earnings": 68,
         "historial_earnings": [
           {
             "periodo": "2026-12-31",
@@ -812,7 +812,7 @@
         "per_forward": 4.4768214,
         "ps": 1.5501269,
         "pb": 0.33061084,
-        "ev_ebitda": -0.325,
+        "ev_ebitda": -0.254,
         "deuda_equity": 0.001,
         "current_ratio": 11.104,
         "quick_ratio": 10.838,
@@ -821,7 +821,7 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 256329856.0,
-        "enterprise_value": -25361604.0,
+        "enterprise_value": -19827898.0,
         "beta": 0.37,
         "precio_objetivo": 14.0,
         "recomendacion": "none"
@@ -842,7 +842,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-03-01",
-        "dias_hasta_earnings": 74,
+        "dias_hasta_earnings": 73,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -987,7 +987,7 @@
         "per_forward": 59.18182,
         "ps": 3.2002482,
         "pb": 2.0798721,
-        "ev_ebitda": 12.654,
+        "ev_ebitda": 12.724,
         "deuda_equity": 145.252,
         "current_ratio": 0.767,
         "quick_ratio": 0.655,
@@ -996,7 +996,7 @@
         "dividend_yield": 4.65,
         "payout_ratio": 3.7995002,
         "market_cap": 194879120.0,
-        "enterprise_value": 325725984.0,
+        "enterprise_value": 327522112.0,
         "beta": 0.968,
         "precio_objetivo": 9.95,
         "recomendacion": "none"
@@ -1130,7 +1130,7 @@
         "per_forward": 15.359941,
         "ps": 2.1292057,
         "pb": 6.838347,
-        "ev_ebitda": 10.848,
+        "ev_ebitda": 11.067,
         "deuda_equity": 38.932,
         "current_ratio": 1.086,
         "quick_ratio": 0.737,
@@ -1139,7 +1139,7 @@
         "dividend_yield": 0.35,
         "payout_ratio": 0.0629,
         "market_cap": 22715643904.0,
-        "enterprise_value": 22518108160.0,
+        "enterprise_value": 22973044736.0,
         "beta": 0.892,
         "precio_objetivo": 75.63636,
         "recomendacion": "buy"
@@ -1282,7 +1282,7 @@
         "dividend_yield": 12.9,
         "payout_ratio": 1.2380999,
         "market_cap": 836607936.0,
-        "enterprise_value": 2233480192.0,
+        "enterprise_value": 2230339072.0,
         "beta": 0.71,
         "precio_objetivo": 9.70833,
         "recomendacion": "none"
@@ -1425,7 +1425,7 @@
         "dividend_yield": 2.87,
         "payout_ratio": 0.3291,
         "market_cap": 252212756480.0,
-        "enterprise_value": 70371057664.0,
+        "enterprise_value": 75247755264.0,
         "beta": 1.231,
         "precio_objetivo": 209.81818,
         "recomendacion": "buy"
@@ -1559,7 +1559,7 @@
         "per_forward": 6.2826414,
         "ps": 0.21997026,
         "pb": 1.191265,
-        "ev_ebitda": 6.44,
+        "ev_ebitda": 6.601,
         "deuda_equity": 37.897,
         "current_ratio": 1.201,
         "quick_ratio": 0.965,
@@ -1568,7 +1568,7 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 8563431424.0,
-        "enterprise_value": 10900434944.0,
+        "enterprise_value": 11172939776.0,
         "beta": 1.25,
         "precio_objetivo": 216.25,
         "recomendacion": "none"
@@ -1702,7 +1702,7 @@
         "per_forward": 15.449009,
         "ps": 1.7621746,
         "pb": 3.9972315,
-        "ev_ebitda": 15.751,
+        "ev_ebitda": 15.704,
         "deuda_equity": 113.962,
         "current_ratio": 0.997,
         "quick_ratio": 0.6,
@@ -1711,7 +1711,7 @@
         "dividend_yield": 1.98,
         "payout_ratio": 0.6739,
         "market_cap": 40163483648.0,
-        "enterprise_value": 51207933952.0,
+        "enterprise_value": 51052482560.0,
         "beta": 1.311,
         "precio_objetivo": 65.57043,
         "recomendacion": "buy"
@@ -1845,7 +1845,7 @@
         "per_forward": 20.97668,
         "ps": 6.0546618,
         "pb": 6.1923394,
-        "ev_ebitda": 14.508,
+        "ev_ebitda": 14.469,
         "deuda_equity": null,
         "current_ratio": 2.679,
         "quick_ratio": 2.567,
@@ -1854,7 +1854,7 @@
         "dividend_yield": 2.1,
         "payout_ratio": 0.36119998,
         "market_cap": 2480776448.0,
-        "enterprise_value": 2302852096.0,
+        "enterprise_value": 2296683520.0,
         "beta": 1.495,
         "precio_objetivo": 160.0,
         "recomendacion": "none"
@@ -1988,7 +1988,7 @@
         "per_forward": 8.180995,
         "ps": 2.932011,
         "pb": 1.1370354,
-        "ev_ebitda": 5.221,
+        "ev_ebitda": 5.136,
         "deuda_equity": 29.102,
         "current_ratio": 15.436,
         "quick_ratio": 13.836,
@@ -1997,7 +1997,7 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 1285153152.0,
-        "enterprise_value": 1043186688.0,
+        "enterprise_value": 1026127104.0,
         "beta": 0.409,
         "precio_objetivo": 33.83333,
         "recomendacion": "none"
@@ -2018,7 +2018,7 @@
     },
     {
       "ticker": "ALCO",
-      "score_long": 4.645,
+      "score_long": 4.555,
       "score_short": 8.45,
       "precio": 35.005,
       "desglose_long": {
@@ -2032,7 +2032,7 @@
         "poc": 7.0,
         "obv": 2.0,
         "fundamental": 7.5,
-        "sentimiento": 6.0,
+        "sentimiento": 5.0,
         "catalizadores": 5.0
       },
       "desglose_short": {
@@ -2131,7 +2131,7 @@
         "per_forward": -7.2354164,
         "ps": 14.229211,
         "pb": 2.5387425,
-        "ev_ebitda": -67.679,
+        "ev_ebitda": -67.524,
         "deuda_equity": 84.539,
         "current_ratio": 7.044,
         "quick_ratio": 6.888,
@@ -2140,16 +2140,16 @@
         "dividend_yield": 0.56,
         "payout_ratio": 0.22729999,
         "market_cap": 257747920.0,
-        "enterprise_value": 291560864.0,
+        "enterprise_value": 290892928.0,
         "beta": 0.928,
         "precio_objetivo": 45.0,
-        "recomendacion": "strong_buy"
+        "recomendacion": "none"
       },
       "sentimiento": {
         "recomendacion_analistas": null,
         "precio_objetivo": null,
-        "insider_compras": 5,
-        "insider_ventas": 1,
+        "insider_compras": 6,
+        "insider_ventas": 4,
         "nota": "OK"
       },
       "catalizadores": {
@@ -2274,7 +2274,7 @@
         "per_forward": 7.8734846,
         "ps": 0.11194468,
         "pb": 1.6327624,
-        "ev_ebitda": 9.763,
+        "ev_ebitda": 9.752,
         "deuda_equity": 444.993,
         "current_ratio": 0.951,
         "quick_ratio": 0.183,
@@ -2283,7 +2283,7 @@
         "dividend_yield": 2.86,
         "payout_ratio": 0.2536,
         "market_cap": 1733194752.0,
-        "enterprise_value": 6261750272.0,
+        "enterprise_value": 6254794752.0,
         "beta": 0.98,
         "precio_objetivo": 81.27273,
         "recomendacion": "buy"
