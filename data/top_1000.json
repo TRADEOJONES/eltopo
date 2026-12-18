@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18 00:05",
+  "fecha": "2026-12-18 00:59",
   "total": 1000,
   "tickers": [
     "BCO",
@@ -256,7 +256,6 @@
     "PLUS",
     "PNRG",
     "BAH",
-    "FCN",
     "FLYW",
     "KNTK",
     "MAX",
@@ -351,6 +350,7 @@
     "RSKD",
     "SNN",
     "EXPD",
+    "FCN",
     "NTCT",
     "USPH",
     "VSCO",
