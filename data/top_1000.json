@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-19 00:02",
+  "fecha": "2026-12-19 00:54",
   "total": 1000,
   "tickers": [
     "VNT",
@@ -576,7 +576,6 @@
     "AMPH",
     "DYN",
     "IOT",
-    "APXT",
     "LFCR",
     "MRNA",
     "AVO",
@@ -675,8 +674,8 @@
     "TIC",
     "SHOP",
     "UI",
-    "CWK",
     "CWST",
+    "CWK",
     "MIDD",
     "NFE",
     "RDCM",
@@ -1001,6 +1000,7 @@
     "WMB",
     "ES",
     "R",
-    "WQEY"
+    "WQEY",
+    "BWMN"
   ]
 }
