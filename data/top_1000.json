@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-22 01:40",
+  "fecha": "2026-12-22 02:49",
   "total": 1000,
   "tickers": [
     "BCO",
@@ -646,6 +646,7 @@
     "OPRT",
     "SAIC",
     "TBBB",
+    "XFLH",
     "AMWL",
     "IQV",
     "LILAK",
@@ -712,6 +713,7 @@
     "RKT",
     "MODG",
     "SBUX",
+    "RCBC",
     "EFOR",
     "HRI",
     "IBEX",
@@ -790,6 +792,7 @@
     "IRM",
     "PWR",
     "TDOC",
+    "TEVA",
     "BLCO",
     "TNK",
     "VMD",
@@ -817,7 +820,6 @@
     "HNGE",
     "LILA",
     "PSQL",
-    "RCBC",
     "RVTY",
     "INN",
     "YEXT",
@@ -911,7 +913,6 @@
     "META",
     "PANW",
     "SFIX",
-    "TEVA",
     "CINF",
     "JAKK",
     "MLM",
@@ -1000,7 +1001,6 @@
     "DXPE",
     "PMCB",
     "ZSL",
-    "AFYA",
-    "ANGO"
+    "AFYA"
   ]
 }
