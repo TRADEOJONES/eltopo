@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-23 00:16",
+  "fecha": "2026-12-23 00:59",
   "total": 1000,
   "tickers": [
     "VNT",
@@ -7,9 +7,9 @@
     "ENSG",
     "BLFS",
     "PDD",
+    "NDAQ",
     "CPRT",
     "ARMK",
-    "PBHC",
     "GXO",
     "QRVO",
     "PRVA",
@@ -17,7 +17,6 @@
     "TCBI",
     "AMPH",
     "BR",
-    "NDAQ",
     "SMHI",
     "WMG",
     "HLX",
@@ -1001,6 +1000,7 @@
     "NRG",
     "AVNS",
     "INVH",
-    "JAKK"
+    "JAKK",
+    "KINS"
   ]
 }
