@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-23 22:28",
+  "fecha": "2026-12-24 00:08",
   "total": 1000,
   "tickers": [
     "PTGX",
@@ -79,7 +79,6 @@
     "EXLS",
     "PPIH",
     "GVA",
-    "TFX",
     "GIB",
     "MRSH",
     "RPD",
@@ -409,6 +408,7 @@
     "ITRI",
     "PWR",
     "SOLS",
+    "TFX",
     "ALSN",
     "CDRE",
     "ELAN",
