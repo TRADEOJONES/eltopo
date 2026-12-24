@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-24 22:26",
+  "fecha": "2026-12-24 23:54",
   "total": 1000,
   "tickers": [
     "IBN",
@@ -375,7 +375,6 @@
     "NCLH",
     "CMBT",
     "IRDM",
-    "DUK",
     "DNTH",
     "NPK",
     "TSCO",
@@ -447,6 +446,7 @@
     "NATL",
     "PI",
     "STAA",
+    "DUK",
     "TPH",
     "FOX",
     "RDCM",
@@ -614,8 +614,8 @@
     "TEX",
     "TYL",
     "UDR",
-    "HRI",
     "HRMY",
+    "HRI",
     "SLAB",
     "ACRE",
     "CZR",
@@ -632,7 +632,6 @@
     "ROL",
     "THC",
     "ASC",
-    "EA",
     "LPG",
     "OKE",
     "TNK",
@@ -1001,6 +1000,7 @@
     "TENB",
     "ZSL",
     "BOOM",
-    "ERAS"
+    "ERAS",
+    "NCT"
   ]
 }

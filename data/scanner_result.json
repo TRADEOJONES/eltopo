@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-24 22:26",
-  "total_analizados": 3203,
-  "tiempo_segundos": 2457.3,
+  "fecha": "2026-12-24 23:54",
+  "total_analizados": 3202,
+  "tiempo_segundos": 2545.6,
   "top_long": [
     {
       "ticker": "IBN",
@@ -4045,14 +4045,14 @@
         "catalizadores": 5.0,
         "fundamental": 5.0
       },
-      "rsi": 37.287308243872964,
-      "macd": -1.3453967852324809,
-      "macd_signal": -1.094006550397152,
+      "rsi": 37.287308104453544,
+      "macd": -1.3453967875089674,
+      "macd_signal": -1.0940065537315111,
       "mm50": 44.84871383666992,
-      "mm200": 43.289934921264646,
+      "mm200": 43.28993522644043,
       "vol_relativo": 0.592235367490298,
-      "atr": 1.753183680277332,
-      "adx": 30.99167752297091,
+      "atr": 1.7531836791323252,
+      "adx": 30.991683193515513,
       "poc": 42.052996074227515,
       "obv": -2635559.0,
       "obv_anterior": -2377100.0,
@@ -4425,7 +4425,7 @@
         "market_cap": 3491014144.0,
         "enterprise_value": null,
         "beta": 0.729,
-        "precio_objetivo": 7.1842456,
+        "precio_objetivo": 7.1841335,
         "recomendacion": "none"
       },
       "sentimiento": {
