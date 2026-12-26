@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-25 23:57",
-  "total_analizados": 3203,
-  "tiempo_segundos": 2859.3,
+  "fecha": "2026-12-26 01:39",
+  "total_analizados": 3202,
+  "tiempo_segundos": 1694.3,
   "top_long": [
     {
       "ticker": "IBN",
@@ -148,7 +148,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-01-15",
-        "dias_hasta_earnings": 20,
+        "dias_hasta_earnings": 19,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -323,7 +323,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-23",
-        "dias_hasta_earnings": 59,
+        "dias_hasta_earnings": 58,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -673,7 +673,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-08",
-        "dias_hasta_earnings": 44,
+        "dias_hasta_earnings": 43,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -848,7 +848,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-22",
-        "dias_hasta_earnings": 58,
+        "dias_hasta_earnings": 57,
         "historial_earnings": [
           {
             "periodo": "2026-06-30",
@@ -1023,7 +1023,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-03-23",
-        "dias_hasta_earnings": 87,
+        "dias_hasta_earnings": 86,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -1164,10 +1164,10 @@
         "margen_bruto": 0.30592,
         "margen_operativo": 0.11951,
         "margen_neto": 0.07095,
-        "per": 15.862745,
+        "per": 17.304813,
         "per_forward": null,
         "ps": 1.1222426,
-        "pb": 2.6176994,
+        "pb": 2.836606,
         "ev_ebitda": 9.016,
         "deuda_equity": 55.062,
         "current_ratio": 2.401,
@@ -1373,7 +1373,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-24",
-        "dias_hasta_earnings": 60,
+        "dias_hasta_earnings": 59,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -1548,7 +1548,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-01",
-        "dias_hasta_earnings": 37,
+        "dias_hasta_earnings": 36,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -1690,7 +1690,7 @@
         "margen_operativo": 0.20205,
         "margen_neto": 0.31882,
         "per": 42.241047,
-        "per_forward": 31.798191,
+        "per_forward": 32.061226,
         "ps": 5.5824714,
         "pb": 2.2795758,
         "ev_ebitda": 23.921,
@@ -1723,7 +1723,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-09",
-        "dias_hasta_earnings": 45,
+        "dias_hasta_earnings": 44,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -1898,7 +1898,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-03",
-        "dias_hasta_earnings": 39,
+        "dias_hasta_earnings": 38,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -2041,7 +2041,7 @@
         "margen_neto": 0.10953,
         "per": 26.48956,
         "per_forward": 14.221901,
-        "ps": 2.763663,
+        "ps": 2.7635496,
         "pb": 2.9009554,
         "ev_ebitda": 11.624,
         "deuda_equity": 44.619,
@@ -2051,7 +2051,7 @@
         "roa": 0.06706,
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
-        "market_cap": 10072263680.0,
+        "market_cap": 10071849984.0,
         "enterprise_value": 10292458496.0,
         "beta": 1.417,
         "precio_objetivo": 91.66667,
@@ -2073,7 +2073,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-01-25",
-        "dias_hasta_earnings": 30,
+        "dias_hasta_earnings": 29,
         "historial_earnings": [
           {
             "periodo": "2026-06-30",
@@ -2248,7 +2248,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-01-20",
-        "dias_hasta_earnings": 25,
+        "dias_hasta_earnings": 24,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -2423,7 +2423,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-05",
-        "dias_hasta_earnings": 41,
+        "dias_hasta_earnings": 40,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -2598,7 +2598,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-24",
-        "dias_hasta_earnings": 60,
+        "dias_hasta_earnings": 59,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -2775,7 +2775,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-09",
-        "dias_hasta_earnings": 45,
+        "dias_hasta_earnings": 44,
         "historial_earnings": [
           {
             "periodo": "2026-06-30",
@@ -2943,7 +2943,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-08",
-        "dias_hasta_earnings": 44,
+        "dias_hasta_earnings": 43,
         "historial_earnings": null,
         "nota": "OK"
       }
@@ -3060,7 +3060,7 @@
         "margen_operativo": 0.021329999,
         "margen_neto": -0.03908,
         "per": null,
-        "per_forward": 37.9081,
+        "per_forward": 36.85032,
         "ps": 0.6309925,
         "pb": 0.8335919,
         "ev_ebitda": 9.391,
@@ -3093,7 +3093,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-22",
-        "dias_hasta_earnings": 58,
+        "dias_hasta_earnings": 57,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -3268,7 +3268,7 @@
       },
       "catalizadores": {
         "proximos_earnings": "2027-02-17",
-        "dias_hasta_earnings": 53,
+        "dias_hasta_earnings": 52,
         "historial_earnings": [
           {
             "periodo": "2026-09-30",
@@ -3934,14 +3934,14 @@
         "catalizadores": 5.0,
         "fundamental": 5.0
       },
-      "rsi": 37.28730810514024,
-      "macd": -1.3453967874564867,
-      "macd_signal": -1.0940065536543269,
+      "rsi": 37.287308104453494,
+      "macd": -1.3453967875089674,
+      "macd_signal": -1.0940065537315111,
       "mm50": 44.84871383666992,
-      "mm200": 43.28993503570557,
+      "mm200": 43.28993522644043,
       "vol_relativo": 0.5920104040032795,
-      "atr": 1.7531836791270006,
-      "adx": 30.99168317122511,
+      "atr": 1.753183679132323,
+      "adx": 30.991683193518345,
       "poc": 42.052996074227515,
       "obv": -2635600.0,
       "obv_anterior": -2377100.0,
@@ -4442,7 +4442,7 @@
         "margen_bruto": 0.91683,
         "margen_operativo": 0.21492,
         "margen_neto": 0.05172,
-        "per": 10.775725,
+        "per": 10.747369,
         "per_forward": 31.90625,
         "ps": 0.52257675,
         "pb": 0.8827789,
@@ -4871,7 +4871,7 @@
         "margen_bruto": 0.0,
         "margen_operativo": 0.48580003,
         "margen_neto": 0.35161,
-        "per": 9.215507,
+        "per": 9.268349,
         "per_forward": 7.3752112,
         "ps": 3.1750355,
         "pb": 1.3952765,
