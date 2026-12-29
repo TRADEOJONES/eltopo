@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-29 00:29",
-  "total_analizados": 3252,
-  "tiempo_segundos": 4477.2,
+  "fecha": "2026-12-29 02:12",
+  "total_analizados": 3256,
+  "tiempo_segundos": 2629.0,
   "universo_usado": 5200,
   "tickers_solicitados": 5200,
-  "tickers_descartados": 1948,
-  "porcentaje_valido": 62.5,
+  "tickers_descartados": 1944,
+  "porcentaje_valido": 62.6,
   "top_long": [
     {
       "ticker": "FWONA",
