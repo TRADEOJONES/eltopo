@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30 00:41",
+  "fecha": "2026-12-30 02:06",
   "total": 1000,
   "tickers": [
     "AVAH",
@@ -89,7 +89,6 @@
     "ATRC",
     "COR",
     "ALH",
-    "DLTR",
     "FNKO",
     "IIIV",
     "OUT",
@@ -247,8 +246,6 @@
     "GENC",
     "IMVT",
     "SEPN",
-    "ENOV",
-    "GPGI",
     "ARLO",
     "GNE",
     "MSA",
@@ -263,7 +260,6 @@
     "SIBN",
     "TRP",
     "ARQT",
-    "CHEF",
     "CSGS",
     "SIGI",
     "CALY",
@@ -447,7 +443,6 @@
     "PTC",
     "SEM",
     "CMBT",
-    "CSWC",
     "CVX",
     "D",
     "IAC",
@@ -908,7 +903,6 @@
     "LMB",
     "PERI",
     "AMPX",
-    "ARTV",
     "CMPS",
     "CTRA",
     "GASS",
@@ -1001,6 +995,12 @@
     "TGT",
     "VTRS",
     "AGX",
-    "APA"
+    "APA",
+    "AVAV",
+    "CLF",
+    "KODK",
+    "LADR",
+    "BRBR",
+    "CHTR"
   ]
 }
