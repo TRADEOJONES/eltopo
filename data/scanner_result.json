@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-31 00:06",
-  "total_analizados": 3188,
-  "tiempo_segundos": 1639.1,
+  "fecha": "2026-12-31 01:47",
+  "total_analizados": 3199,
+  "tiempo_segundos": 2960.9,
   "top_long": [
     {
       "ticker": "PTGX",
@@ -118,7 +118,7 @@
         "per_forward": 425.41516,
         "ps": 17.518074,
         "pb": 8.900578,
-        "ev_ebitda": 27.759,
+        "ev_ebitda": 27.328,
         "deuda_equity": 0.796,
         "current_ratio": 19.852,
         "quick_ratio": 19.76,
@@ -127,7 +127,7 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 9664545792.0,
-        "enterprise_value": 9012791296.0,
+        "enterprise_value": 8873112576.0,
         "beta": 1.224,
         "precio_objetivo": 183.35715,
         "recomendacion": "none"
@@ -468,7 +468,7 @@
         "per_forward": 27.317451,
         "ps": 1.9230266,
         "pb": 2.4623735,
-        "ev_ebitda": 12.875,
+        "ev_ebitda": 12.96,
         "deuda_equity": 56.257,
         "current_ratio": 0.834,
         "quick_ratio": 0.621,
@@ -477,9 +477,9 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 9532250112.0,
-        "enterprise_value": 12062715904.0,
+        "enterprise_value": 12142550016.0,
         "beta": 0.939,
-        "precio_objetivo": 32.44219,
+        "precio_objetivo": 32.45366,
         "recomendacion": "buy"
       },
       "sentimiento": {
@@ -1840,7 +1840,7 @@
         "dividend_yield": 17.3,
         "payout_ratio": 5.3077,
         "market_cap": 810658624.0,
-        "enterprise_value": 2431648512.0,
+        "enterprise_value": 2420543744.0,
         "beta": 0.708,
         "precio_objetivo": 8.625,
         "recomendacion": "none"
@@ -2269,7 +2269,7 @@
         "dividend_yield": 22.57,
         "payout_ratio": 3.8621,
         "market_cap": 205173648.0,
-        "enterprise_value": 590479040.0,
+        "enterprise_value": 587873664.0,
         "beta": 1.023,
         "precio_objetivo": 4.54167,
         "recomendacion": "none"
@@ -2546,7 +2546,7 @@
         "per_forward": 10.597128,
         "ps": 1.0713294,
         "pb": 2.553176,
-        "ev_ebitda": 10.698,
+        "ev_ebitda": 10.531,
         "deuda_equity": 105.005,
         "current_ratio": 1.967,
         "quick_ratio": 1.087,
@@ -2555,7 +2555,7 @@
         "dividend_yield": 3.29,
         "payout_ratio": 0.426,
         "market_cap": 808850432.0,
-        "enterprise_value": 1153178496.0,
+        "enterprise_value": 1135178496.0,
         "beta": 1.144,
         "precio_objetivo": 51.25,
         "recomendacion": "buy"
@@ -2698,7 +2698,7 @@
         "dividend_yield": 0.0,
         "payout_ratio": 0.0,
         "market_cap": 1390133504.0,
-        "enterprise_value": 602534784.0,
+        "enterprise_value": 574054144.0,
         "beta": null,
         "precio_objetivo": 32.53333,
         "recomendacion": "buy"
@@ -2975,7 +2975,7 @@
         "per_forward": 11.032258,
         "ps": 2.2355628,
         "pb": 3.184753,
-        "ev_ebitda": 8.987,
+        "ev_ebitda": 8.791,
         "deuda_equity": 0.749,
         "current_ratio": 4.392,
         "quick_ratio": 3.363,
@@ -2984,7 +2984,7 @@
         "dividend_yield": 1.34,
         "payout_ratio": 0.1667,
         "market_cap": 11182086144.0,
-        "enterprise_value": 9976549376.0,
+        "enterprise_value": 9758574592.0,
         "beta": 1.018,
         "precio_objetivo": 78.0,
         "recomendacion": "none"
