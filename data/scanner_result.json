@@ -1,7 +1,7 @@
 {
-  "fecha": "2027-01-01 00:35",
-  "total_analizados": 3189,
-  "tiempo_segundos": 2519.6,
+  "fecha": "2027-01-01 02:25",
+  "total_analizados": 3204,
+  "tiempo_segundos": 3906.4,
   "top_long": [
     {
       "ticker": "IBN",
@@ -1182,7 +1182,7 @@
         "enterprise_value": 3105771520.0,
         "beta": 1.387,
         "precio_objetivo": 192.0,
-        "recomendacion": "strong_buy"
+        "recomendacion": "none"
       },
       "sentimiento": {
         "recomendacion_analistas": {
@@ -1869,7 +1869,7 @@
         "per": 14.806452,
         "per_forward": 12.429761,
         "ps": null,
-        "pb": null,
+        "pb": 0.0022909222,
         "ev_ebitda": null,
         "deuda_equity": 80.995,
         "current_ratio": 1.735,
@@ -1878,7 +1878,7 @@
         "roa": 0.036989998,
         "dividend_yield": 3.21,
         "payout_ratio": 0.5802,
-        "market_cap": null,
+        "market_cap": 1699579136.0,
         "enterprise_value": null,
         "beta": 0.237,
         "precio_objetivo": 10.225,
@@ -2025,7 +2025,7 @@
         "enterprise_value": -526316224.0,
         "beta": 0.936,
         "precio_objetivo": null,
-        "recomendacion": "none"
+        "recomendacion": "hold"
       },
       "sentimiento": {
         "recomendacion_analistas": null,
@@ -2582,7 +2582,7 @@
         "margen_operativo": 0.46196997,
         "margen_neto": 0.24695,
         "per": 8.368421,
-        "per_forward": 4.8108926,
+        "per_forward": 5.4798107,
         "ps": 1.9213932,
         "pb": 1.2977473,
         "ev_ebitda": 2.922,
